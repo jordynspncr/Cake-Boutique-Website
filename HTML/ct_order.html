@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order a Cake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top-bar">
+    <h1>La Boutique de Gâteaux</h1>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="Cake Boutique.html">Home</a></li>
+    </ul>
+  </nav>
+</header>
+<section class="order-section">
+ 
+  <h1 class="order-title">Our Cakes & Ordering</h1>
+
+  <div class="content-row">
+
+    <div class="left-side">
+      <img src="cake10.png" class="order-image">
+  
+  <table>
+  <tr>
+    <th>Item</th>
+    <th>Description</th>
+    <th>Cost</th>
+  </tr>
+  <tr>
+    <td>Mixed Berry Paris Cake</td>
+    <td>Moist vanilla sponge layered with smooth vanilla buttercream, 
+      topped with a medley of fresh mixed berries.</td>
+    <td>$70</td>
+  </tr>
+   <tr>
+    <td>Chocolate Ganache Cake</td>
+    <td>Rich chocolate sponge layered and coated with silky, decadent chocolate ganache.</td>
+    <td>$65</td>
+  </tr>
+   <tr>
+    <td>Red Velvet Signature Cake</td>
+    <td>Classic red velvet sponge layered with smooth, tangy cream cheese frosting.</td>
+    <td>$60</td>
+    </tr>
+     <tr>
+    <td>Dark Chocolate Raspberry Cake</td>
+    <td>Rich, moist dark chocolate sponge layered with smooth chocolate ganache 
+      and a bright raspberry filling for a perfect balance of deep cocoa and tart fruit.</td>
+    <td>$70</td>
+  </tr>
+   <tr>
+    <td>Tiramisu Layer Cake</td>
+    <td>Soft coffee-soaked sponge layered with creamy mascarpone frosting and a light dusting of cocoa,
+     inspired by the classic Italian dessert.</td>
+    <td>$75</td>
+  </tr>
+   <tr>
+    <td>Strawberry Chantilly Cake</td>
+    <td>Fluffy vanilla sponge layered with light Chantilly cream and fresh strawberries, 
+      inspired by classic French bakery cakes.</td>
+    <td>$65</td>
+  </tr>
+  <tr>
+    <td>Chocolate Hazelnut Cake</td>
+    <td>Rich chocolate sponge with smooth hazelnut praline cream, inspired by Parisian chocolate shops.</td>
+    <td>$80</td>
+  </tr>
+</table>
+    </div>
+
+  <form class="order-form">
+    <h2>Order a Cake</h2>
+
+    <label>First Name</label>
+    <input type="text" name="firstName" required>
+
+    <label>Last Name</label>
+    <input type="text" name="lastName" required>
+
+<label>Select Cake(s)</label>
+
+<div class="checkbox-group">
+  <label><input type="checkbox" name="cake[]" value="Mixed Berry Paris Cake"> Mixed Berry Paris Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Chocolate Ganache Cake"> Chocolate Ganache Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Red Velvet Signature Cake"> Red Velvet Signature Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Dark Chocolate Raspberry Cake"> Dark Chocolate Raspberry Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Tiramisu Layer Cake"> Tiramisu Layer Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Strawberry Chantilly Cake"> Strawberry Chantilly Cake</label>
+
+  <label><input type="checkbox" name="cake[]" value="Chocolate Hazelnut Cake"> Chocolate Hazelnut Cake</label>
+</div>
+
+    <label>Payment Method</label>
+    <select name="payment" id="payment">
+      <option value="">Select</option>
+      <option value="credit">Credit Card</option>
+      <option value="debit">Debit Card</option>
+    </select>
+
+    <div id="card-info" style="display: none;">
+      <label>Card Number</label>
+      <input type="text" placeholder="1234 5678 9012 3456">
+
+      <label>Expiration Date</label>
+      <input type="month">
+
+      <label>CVV</label>
+      <input type="text" placeholder="123">
+    </div>
+
+    <label>Pickup Date</label>
+    <input type="date" name="pickupDate" required>
+
+    <button type="submit">Place Order</button>
+    
+  </form>
+</section>
+<script src="script.js"></script>
+
+</body>
+<footer>
+  <footer>
+  <h2>Contact Us</h2>
+  <p>Call: (406) 123-4567</p>
+  <p>Email: cake.boutique@gmail.com</p>
+  <div class="footer-links">
+  <p class="explore">Explore More:</p>
+  <a href="https://maps.google.com" target="_blank">Our Location</a>
+  <p class="insta">Follow us for inspiration:</p>
+ <a href="https://www.instagram.com" target="_blank">Instagram</a>
+  </div>
+</footer>
+</html>
